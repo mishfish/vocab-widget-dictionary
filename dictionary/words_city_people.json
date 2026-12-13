@@ -106,6 +106,6 @@
 {"id":"pill","c":"body","l":3,"en":"pill","es":"la pastilla","fr":"le comprimé","de":"die Tablette","pt":"o comprimido","ja":"錠剤","jr":"じょうざい · jōzai","pl":"tabletka","cs":"prášek","uk":"пігулка"},
 {"id":"patient","c":"body","l":3,"en":"patient (person)","es":"el paciente","fr":"le patient","de":"der Patient","pt":"o paciente","ja":"患者","jr":"かんじゃ · kanja","pl":"pacjent","cs":"pacient","uk":"пацієнт"},
 {"id":"ambulance","c":"body","l":4,"en":"ambulance","es":"la ambulancia","fr":"l'ambulance","de":"der Krankenwagen","pt":"a ambulância","ja":"救急車","jr":"きゅうきゅうしゃ · kyūkyūsha","pl":"karetka","cs":"sanitka","uk":"швидка допомога"},
-{"id":"wound","c":"body","l":3,"en":"injury","es":"la herida","fr":"la blessure","de":"die Verletzung","pt":"a ferida","ja":"怪我","jr":"けが · kega","pl":"rana","cs":"zranění","uk":"рана"},
+{"id":"wound","c":"body","l":3,"en":"wound","es":"la herida","fr":"la blessure","de":"die Verletzung","pt":"a ferida","ja":"怪我","jr":"けが · kega","pl":"rana","cs":"zranění","uk":"рана"},
 {"id":"beard","c":"body","l":3,"en":"beard","es":"la barba","fr":"la barbe","de":"der Bart","pt":"a barba","ja":"髭","jr":"ひげ · hige","pl":"broda","cs":"vousy","uk":"борода"}
 ]

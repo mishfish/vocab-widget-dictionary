@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "files": [
     "words.json",
     "words_adjectives.json",
@@ -17,7 +17,30 @@
     "words_phrases.json",
     "words_society.json",
     "words_time_work.json",
-    "words_verbs.json"
+    "words_verbs.json",
+    "words_x01.json",
+    "words_x02.json",
+    "words_x03.json",
+    "words_x04.json",
+    "words_x05.json",
+    "words_x06.json",
+    "words_x07.json",
+    "words_x08.json",
+    "words_x09.json",
+    "words_x10.json",
+    "words_x11.json",
+    "words_x12.json",
+    "words_x13.json",
+    "words_x14.json",
+    "words_x15.json",
+    "words_x16.json",
+    "words_x17.json",
+    "words_x18.json",
+    "words_x19.json",
+    "words_x20.json",
+    "words_x21.json",
+    "words_x22.json",
+    "words_x23.json"
   ],
-  "sha256": "153bcf33821a9190a698fa4c95533fab64cdebfeb1c45a2ec5743e13c2f85634"
+  "sha256": "1ef2eb54a7beaa3e3d3ff27c102c33127408bf802f4ad02632fb316b04f66a95"
 }
