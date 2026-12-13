@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "files": [
+    "words.json",
+    "words_adjectives.json",
+    "words_advanced.json",
+    "words_city_people.json",
+    "words_food_home.json",
+    "words_ideas.json",
+    "words_misc.json",
+    "words_more_adjectives.json",
+    "words_more_city_work.json",
+    "words_more_food_home.json",
+    "words_more_life.json",
+    "words_more_verbs.json",
+    "words_nature.json",
+    "words_phrases.json",
+    "words_society.json",
+    "words_time_work.json",
+    "words_verbs.json"
+  ],
+  "sha256": "153bcf33821a9190a698fa4c95533fab64cdebfeb1c45a2ec5743e13c2f85634"
+}
