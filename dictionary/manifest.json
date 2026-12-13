@@ -1,10 +1,11 @@
 {
-  "version": 3,
+  "version": 4,
   "files": [
     "words.json",
     "words_adjectives.json",
     "words_advanced.json",
     "words_city_people.json",
+    "words_examples_a1.json",
     "words_food_home.json",
     "words_ideas.json",
     "words_misc.json",
@@ -42,5 +43,5 @@
     "words_x22.json",
     "words_x23.json"
   ],
-  "sha256": "1ef2eb54a7beaa3e3d3ff27c102c33127408bf802f4ad02632fb316b04f66a95"
+  "sha256": "b103acd40c9d822062523b0b771e926b40ede732e89b4e0dff8a55d6d90295b4"
 }
